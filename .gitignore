@@ -1,0 +1,21 @@
+# Simulation Output
+sim/*.out
+sim/*.vvp
+sim/*.vcd
+
+# GTKWave Temporary Files
+*.fst
+*.lxt
+*.lxt2
+*.ghw
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

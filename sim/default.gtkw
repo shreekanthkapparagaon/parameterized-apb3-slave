@@ -1,0 +1,61 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Sun Jul 05 19:51:50 2026
+[*]
+[dumpfile] "apb3_slave.vcd"
+[dumpfile_mtime] "Sun Jul 05 19:45:18 2026"
+[dumpfile_size] 27424
+[savefile] "default.gtkw"
+[timestart] 0
+[size] 1920 1009
+[pos] -191 -191
+*-18.151896 1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_apb3_slave.
+[sst_width] 197
+[signals_width] 174
+[sst_expanded] 1
+[sst_vpaned_height] 297
+@28
+[color] 2
+tb_apb3_slave.PCLK
+[color] 2
+tb_apb3_slave.PRESETn
+[color] 3
+tb_apb3_slave.PSEL
+[color] 3
+tb_apb3_slave.PENABLE
+[color] 3
+tb_apb3_slave.PWRITE
+@22
+[color] 3
+tb_apb3_slave.PADDR[7:0]
+[color] 3
+tb_apb3_slave.PWDATA[31:0]
+[color] 3
+tb_apb3_slave.PRDATA[31:0]
+@28
+[color] 3
+tb_apb3_slave.PREADY
+[color] 4
+tb_apb3_slave.PSLVERR
+[color] 6
+tb_apb3_slave.dut.addr_valid
+@23
+[color] 6
+tb_apb3_slave.dut.reg_index[2:0]
+@28
+[color] 7
+tb_apb3_slave.dut.write_access
+[color] 7
+tb_apb3_slave.dut.read_access
+@22
+tb_apb3_slave.dut.\reg_bank[0][31:0]
+tb_apb3_slave.dut.\reg_bank[1][31:0]
+tb_apb3_slave.dut.\reg_bank[2][31:0]
+tb_apb3_slave.dut.\reg_bank[3][31:0]
+tb_apb3_slave.dut.\reg_bank[4][31:0]
+tb_apb3_slave.dut.\reg_bank[5][31:0]
+tb_apb3_slave.dut.\reg_bank[6][31:0]
+tb_apb3_slave.dut.\reg_bank[7][31:0]
+[pattern_trace] 1
+[pattern_trace] 0
